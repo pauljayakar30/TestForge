@@ -1,0 +1,13 @@
+# Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Coverage Reports
+htmlcov/
+coverage.json
+.coverage
